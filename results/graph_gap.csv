@@ -1,0 +1,7 @@
+t,left,right,delta1,delta2
+1,B,BAAABB,0,0
+2,BB,AAABB,0,0
+3,BBA,AABB,0,0
+4,BBAA,ABB,0,0
+5,BBAAA,BB,0,0
+6,BBAAAB,B,0,0

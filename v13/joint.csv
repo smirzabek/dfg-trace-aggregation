@@ -1,0 +1,5 @@
+family,labelled_edges,intervals,subgraphs,positive_possible,at_least_two,loose_16a,joint_errors
+K22_double,8,6561,65536,0,0,2837,0
+K33,9,19683,262144,0,0,6556,0
+K22_triple,12,531441,16777216,36695,0,145374,0
+K33_plus3_on_00,12,531441,16777216,176328,7936,215775,0
