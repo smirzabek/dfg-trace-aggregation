@@ -1,12 +1,8 @@
 {
-  "host_cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
-  "system": "Linux",
-  "release": "6.18.64",
-  "arch": "x86_64",
+  "CPU": "AMD EPYC 9V74 80-Core Processor",
+  "available_cpus": 9,
+  "kernel": "6.18.64",
   "python": "3.12.16",
-  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
-  "flags": "-std=c++17 -O3",
-  "rounds": 12,
-  "affinity": 2,
-  "sample": "all"
+  "SQLite": "3.55.0",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0"
 }

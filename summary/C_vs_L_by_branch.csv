@@ -1,0 +1,10 @@
+source,branch,n,C_faster_than_L,median_pct
+table,equality,44,19,-0.657309035
+table,path_yes,15,15,41.524955
+table,full_W,5,0,-8.61063816
+table_mixed,equality,44,21,-0.137737823
+table_mixed,path_yes,15,15,41.9476998
+table_mixed,full_W,5,0,-8.51681393
+xes,equality,44,27,0.612299273
+xes,path_yes,15,13,5.81715775
+xes,full_W,5,0,-1.28250836

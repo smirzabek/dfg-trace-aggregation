@@ -30,3 +30,5 @@ figure/
 .idea/
 .DS_Store
 Thumbs.db
+
+!summary/*.pdf

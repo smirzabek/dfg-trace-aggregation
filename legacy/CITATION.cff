@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software and the exact revision used in your analysis."
+title: "Selective trace aggregation for parallel directly-follows graph construction"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Karshiyev
+    given-names: Zaynidin
+    affiliation: "Samarkand Branch of Tashkent University of Information Technologies named after Muhammad al-Khwarizmi"
+  - family-names: Sattarov
+    given-names: Mirzabek
+    affiliation: "Samarkand State University named after Sharof Rashidov"
+abstract: >-
+  Code and derived measurements for comparing complete and selective
+  aggregation of traces in event logs. The package implements the endpoint
+  screen, direct and two-stage planners, worker protocols and SQL checks.
+keywords:
+  - process mining
+  - directly-follows graph
+  - event logs
+  - contiguous partitioning
+  - selective aggregation
+  - reproducibility
+

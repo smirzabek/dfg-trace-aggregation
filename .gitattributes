@@ -1,3 +1,5 @@
 # Retain exact bytes on every platform, including the archived CRLF CSVs.
 * -text
 *.png binary
+
+*.pdf binary

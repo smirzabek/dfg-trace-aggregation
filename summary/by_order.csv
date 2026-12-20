@@ -1,0 +1,3 @@
+order,settings,wins,bytes_saved,full_H,full_L,full_C,median_reply_pct,max_reply_pct,max_total_pct
+CASE,240,77,2832,28,77,13,0,0.341685649,0.0156805352
+TIME,240,73,2960,77,73,32,0,0.22675737,0.061709349
